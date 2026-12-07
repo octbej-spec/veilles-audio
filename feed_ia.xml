@@ -8,14 +8,14 @@
     <atom:link href="https://octbej-spec.github.io/veilles-audio/feed_ia.xml" rel="self" type="application/rss+xml" />
     <language>fr-ca</language>
     <description>Émission quotidienne d'actualités, astuces pratiques et formation continue en intelligence artificielle.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 13:23:11 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:31:18 -0500</lastBuildDate>
     <itunes:author>Veille Quotidienne</itunes:author>
     <itunes:summary>Émission quotidienne d'actualités, astuces pratiques et formation continue en intelligence artificielle.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News" />
     <item>
       <title>07/12/26 — Veille IA</title>
-      <description>Émission quotidienne Intelligence Artificielle du 07/12/2026.</description>
+      <description>Veille IA du 07/12/2026.</description>
       <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/07-12-26_IA.mp3" length="10958880" type="audio/mpeg" />
       <guid isPermaLink="false">veille-ia-2026-12-07</guid>
       <pubDate>Mon, 07 Dec 2026 06:15:00 -0500</pubDate>
@@ -24,7 +24,7 @@
     </item>
     <item>
       <title>06/12/26 — Veille IA</title>
-      <description>Émission quotidienne Intelligence Artificielle du 06/12/2026.</description>
+      <description>Veille IA du 06/12/2026.</description>
       <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/06-12-26_IA.mp3" length="12304800" type="audio/mpeg" />
       <guid isPermaLink="false">veille-ia-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 06:15:00 -0500</pubDate>
@@ -33,7 +33,7 @@
     </item>
     <item>
       <title>05/12/26 — Veille IA</title>
-      <description>Émission quotidienne Intelligence Artificielle du 05/12/2026.</description>
+      <description>Veille IA du 05/12/2026.</description>
       <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/05-12-26_IA.mp3" length="13069440" type="audio/mpeg" />
       <guid isPermaLink="false">veille-ia-2026-12-05</guid>
       <pubDate>Sat, 05 Dec 2026 06:15:00 -0500</pubDate>
@@ -42,7 +42,7 @@
     </item>
     <item>
       <title>04/12/26 — Veille IA</title>
-      <description>Émission quotidienne Intelligence Artificielle du 04/12/2026.</description>
+      <description>Veille IA du 04/12/2026.</description>
       <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/04-12-26_IA.mp3" length="18507840" type="audio/mpeg" />
       <guid isPermaLink="false">veille-ia-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 06:15:00 -0500</pubDate>
@@ -51,7 +51,7 @@
     </item>
     <item>
       <title>03/12/26 — Veille IA</title>
-      <description>Émission quotidienne Intelligence Artificielle du 03/12/2026.</description>
+      <description>Veille IA du 03/12/2026.</description>
       <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/03-12-26_IA.mp3" length="6264000" type="audio/mpeg" />
       <guid isPermaLink="false">veille-ia-2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 06:15:00 -0500</pubDate>
@@ -60,7 +60,7 @@
     </item>
     <item>
       <title>02/12/26 — Veille IA</title>
-      <description>Émission quotidienne Intelligence Artificielle du 02/12/2026.</description>
+      <description>Veille IA du 02/12/2026.</description>
       <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/02-12-26_IA.mp3" length="21672480" type="audio/mpeg" />
       <guid isPermaLink="false">veille-ia-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 06:15:00 -0500</pubDate>
@@ -69,7 +69,7 @@
     </item>
     <item>
       <title>30/11/26 — Veille IA</title>
-      <description>Émission quotidienne Intelligence Artificielle du 30/11/2026.</description>
+      <description>Veille IA du 30/11/2026.</description>
       <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/30-11-26_IA.mp3" length="13917600" type="audio/mpeg" />
       <guid isPermaLink="false">veille-ia-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 06:15:00 -0500</pubDate>

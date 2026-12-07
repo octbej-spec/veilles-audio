@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Veille Forme et Nutrition</title>
+    <link>https://octbej-spec.github.io/veilles-audio</link>
+    <atom:link href="https://octbej-spec.github.io/veilles-audio/feed_forme_nutrition.xml" rel="self" type="application/rss+xml" />
+    <language>fr-ca</language>
+    <description>Émission hebdomadaire Forme et Nutrition personnalisée pour Yasmina.</description>
+    <lastBuildDate>Mon, 07 Dec 2026 13:31:18 -0500</lastBuildDate>
+    <itunes:author>Veille Quotidienne</itunes:author>
+    <itunes:summary>Émission hebdomadaire Forme et Nutrition personnalisée pour Yasmina.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="News" />
+    <item>
+      <title>05/12/26 — Veille Forme et Nutrition</title>
+      <description>Veille Forme et Nutrition du 05/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/Podcast_Veille_Forme_Nutrition_2026-12-05.mp3" length="13010400" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-forme_nutrition-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 -0500</pubDate>
+      <itunes:duration>00:09:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
