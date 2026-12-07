@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Veille IA</title>
+    <link>https://octbej-spec.github.io/veilles-audio</link>
+    <atom:link href="https://octbej-spec.github.io/veilles-audio/feed_ia.xml" rel="self" type="application/rss+xml" />
+    <language>fr-ca</language>
+    <description>Émission quotidienne d'actualités, astuces pratiques et formation continue en intelligence artificielle.</description>
+    <lastBuildDate>Mon, 07 Dec 2026 13:23:11 -0500</lastBuildDate>
+    <itunes:author>Veille Quotidienne</itunes:author>
+    <itunes:summary>Émission quotidienne d'actualités, astuces pratiques et formation continue en intelligence artificielle.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="News" />
+    <item>
+      <title>07/12/26 — Veille IA</title>
+      <description>Émission quotidienne Intelligence Artificielle du 07/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/07-12-26_IA.mp3" length="10958880" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-ia-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:07:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>06/12/26 — Veille IA</title>
+      <description>Émission quotidienne Intelligence Artificielle du 06/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/06-12-26_IA.mp3" length="12304800" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-ia-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:08:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>05/12/26 — Veille IA</title>
+      <description>Émission quotidienne Intelligence Artificielle du 05/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/05-12-26_IA.mp3" length="13069440" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-ia-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:09:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>04/12/26 — Veille IA</title>
+      <description>Émission quotidienne Intelligence Artificielle du 04/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/04-12-26_IA.mp3" length="18507840" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-ia-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:12:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>03/12/26 — Veille IA</title>
+      <description>Émission quotidienne Intelligence Artificielle du 03/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/03-12-26_IA.mp3" length="6264000" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-ia-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:04:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>02/12/26 — Veille IA</title>
+      <description>Émission quotidienne Intelligence Artificielle du 02/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/02-12-26_IA.mp3" length="21672480" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-ia-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:15:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>30/11/26 — Veille IA</title>
+      <description>Émission quotidienne Intelligence Artificielle du 30/11/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/30-11-26_IA.mp3" length="13917600" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-ia-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:09:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

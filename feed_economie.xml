@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Veille Économie</title>
+    <link>https://octbej-spec.github.io/veilles-audio</link>
+    <atom:link href="https://octbej-spec.github.io/veilles-audio/feed_economie.xml" rel="self" type="application/rss+xml" />
+    <language>fr-ca</language>
+    <description>Émission quotidienne d'analyse économique, marchés financiers et impacts concrets au Canada.</description>
+    <lastBuildDate>Mon, 07 Dec 2026 13:23:11 -0500</lastBuildDate>
+    <itunes:author>Veille Quotidienne</itunes:author>
+    <itunes:summary>Émission quotidienne d'analyse économique, marchés financiers et impacts concrets au Canada.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="News" />
+    <item>
+      <title>07/12/26 — Veille Économie</title>
+      <description>Émission quotidienne Économie et Marchés du 07/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/07-12-26_Economie.mp3" length="14228160" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-eco-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:09:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>06/12/26 — Veille Économie</title>
+      <description>Émission quotidienne Économie et Marchés du 06/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/06-12-26_Economie.mp3" length="14482080" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-eco-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:10:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>05/12/26 — Veille Économie</title>
+      <description>Émission quotidienne Économie et Marchés du 05/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/05-12-26_Economie.mp3" length="16495200" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-eco-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:11:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>04/12/26 — Veille Économie</title>
+      <description>Émission quotidienne Économie et Marchés du 04/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/04-12-26_Economie.mp3" length="19880160" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-eco-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:13:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>02/12/26 — Veille Économie</title>
+      <description>Émission quotidienne Économie et Marchés du 02/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/02-12-26_Economie.mp3" length="19464000" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-eco-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:13:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>01/12/26 — Veille Économie</title>
+      <description>Émission quotidienne Économie et Marchés du 01/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/01-12-26_Economie.mp3" length="10810560" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-eco-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:07:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>30/11/26 — Veille Économie</title>
+      <description>Émission quotidienne Économie et Marchés du 30/11/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/30-11-26_Economie.mp3" length="8974560" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-eco-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:06:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
