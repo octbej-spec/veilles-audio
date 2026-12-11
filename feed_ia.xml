@@ -8,11 +8,20 @@
     <atom:link href="https://octbej-spec.github.io/veilles-audio/feed_ia.xml" rel="self" type="application/rss+xml" />
     <language>fr-ca</language>
     <description>Émission quotidienne d'actualités, astuces pratiques et formation continue en intelligence artificielle.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 10:45:10 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:22:15 -0500</lastBuildDate>
     <itunes:author>Veille Quotidienne</itunes:author>
     <itunes:summary>Émission quotidienne d'actualités, astuces pratiques et formation continue en intelligence artificielle.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News" />
+    <item>
+      <title>11/12/26 — Veille IA</title>
+      <description>Veille IA du 11/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/11-12-26_IA.mp3" length="10930560" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-ia-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 06:15:00 -0500</pubDate>
+      <itunes:duration>00:07:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>10/12/26 — Veille IA</title>
       <description>Veille IA du 10/12/2026.</description>
@@ -65,15 +74,6 @@
       <guid isPermaLink="false">veille-ia-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 06:15:00 -0500</pubDate>
       <itunes:duration>00:12:51</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>03/12/26 — Veille IA</title>
-      <description>Veille IA du 03/12/2026.</description>
-      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/03-12-26_IA.mp3" length="6264000" type="audio/mpeg" />
-      <guid isPermaLink="false">veille-ia-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 06:15:00 -0500</pubDate>
-      <itunes:duration>00:04:21</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
