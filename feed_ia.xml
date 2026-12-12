@@ -8,17 +8,26 @@
     <atom:link href="https://octbej-spec.github.io/veilles-audio/feed_ia.xml" rel="self" type="application/rss+xml" />
     <language>fr-ca</language>
     <description>Émission quotidienne d'actualités, astuces pratiques et formation continue en intelligence artificielle.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 10:45:17 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:39:59 -0500</lastBuildDate>
     <itunes:author>Veille Quotidienne</itunes:author>
     <itunes:summary>Émission quotidienne d'actualités, astuces pratiques et formation continue en intelligence artificielle.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News" />
     <item>
+      <title>12/12/26 — Veille IA</title>
+      <description>Veille IA du 12/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/12-12-26_IA.mp3" length="14436960" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-ia-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:10:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>11/12/26 — Veille IA</title>
       <description>Veille IA du 11/12/2026.</description>
       <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/11-12-26_IA.mp3" length="10930560" type="audio/mpeg" />
       <guid isPermaLink="false">veille-ia-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 06:15:00 -0500</pubDate>
+      <pubDate>Fri, 11 Dec 2026 05:30:00 -0500</pubDate>
       <itunes:duration>00:07:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -27,7 +36,7 @@
       <description>Veille IA du 10/12/2026.</description>
       <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/10-12-26_IA.mp3" length="10739520" type="audio/mpeg" />
       <guid isPermaLink="false">veille-ia-2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 06:15:00 -0500</pubDate>
+      <pubDate>Thu, 10 Dec 2026 05:30:00 -0500</pubDate>
       <itunes:duration>00:07:27</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -36,7 +45,7 @@
       <description>Veille IA du 09/12/2026.</description>
       <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/09-12-26_IA.mp3" length="12643680" type="audio/mpeg" />
       <guid isPermaLink="false">veille-ia-2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 06:15:00 -0500</pubDate>
+      <pubDate>Wed, 09 Dec 2026 05:30:00 -0500</pubDate>
       <itunes:duration>00:08:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -45,7 +54,7 @@
       <description>Veille IA du 07/12/2026.</description>
       <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/07-12-26_IA.mp3" length="10958880" type="audio/mpeg" />
       <guid isPermaLink="false">veille-ia-2026-12-07</guid>
-      <pubDate>Mon, 07 Dec 2026 06:15:00 -0500</pubDate>
+      <pubDate>Mon, 07 Dec 2026 05:30:00 -0500</pubDate>
       <itunes:duration>00:07:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -54,7 +63,7 @@
       <description>Veille IA du 06/12/2026.</description>
       <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/06-12-26_IA.mp3" length="12304800" type="audio/mpeg" />
       <guid isPermaLink="false">veille-ia-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 06:15:00 -0500</pubDate>
+      <pubDate>Sun, 06 Dec 2026 05:30:00 -0500</pubDate>
       <itunes:duration>00:08:32</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -63,17 +72,8 @@
       <description>Veille IA du 05/12/2026.</description>
       <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/05-12-26_IA.mp3" length="13069440" type="audio/mpeg" />
       <guid isPermaLink="false">veille-ia-2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 06:15:00 -0500</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:30:00 -0500</pubDate>
       <itunes:duration>00:09:04</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>04/12/26 — Veille IA</title>
-      <description>Veille IA du 04/12/2026.</description>
-      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/04-12-26_IA.mp3" length="18507840" type="audio/mpeg" />
-      <guid isPermaLink="false">veille-ia-2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 06:15:00 -0500</pubDate>
-      <itunes:duration>00:12:51</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
