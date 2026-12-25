@@ -8,11 +8,20 @@
     <atom:link href="https://octbej-spec.github.io/veilles-audio/feed_mode_bons_plans.xml" rel="self" type="application/rss+xml" />
     <language>fr-ca</language>
     <description>Émission hebdomadaire Mode et Bons Plans personnalisée pour Yasmina.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 09:00:07 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:05:08 -0500</lastBuildDate>
     <itunes:author>Veille Quotidienne</itunes:author>
     <itunes:summary>Émission hebdomadaire Mode et Bons Plans personnalisée pour Yasmina.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News" />
+    <item>
+      <title>25/12/26 — Veille Mode et Bons Plans</title>
+      <description>Veille Mode et Bons Plans du 25/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/Podcast_Veille_Mode_Bons_Plans_2026-12-25.mp3" length="14868960" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-mode_bons_plans-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 -0500</pubDate>
+      <itunes:duration>00:10:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>18/12/26 — Veille Mode et Bons Plans</title>
       <description>Veille Mode et Bons Plans du 18/12/2026.</description>
