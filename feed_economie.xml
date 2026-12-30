@@ -8,11 +8,20 @@
     <atom:link href="https://octbej-spec.github.io/veilles-audio/feed_economie.xml" rel="self" type="application/rss+xml" />
     <language>fr-ca</language>
     <description>Émission quotidienne d'analyse économique, marchés financiers et impacts concrets au Canada.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 12:04:08 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:39:33 -0500</lastBuildDate>
     <itunes:author>Veille Quotidienne</itunes:author>
     <itunes:summary>Émission quotidienne d'analyse économique, marchés financiers et impacts concrets au Canada.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News" />
+    <item>
+      <title>30/12/26 — Veille Économie</title>
+      <description>Veille Économie du 30/12/2026.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/30-12-26_Economie.mp3" length="15718080" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-economie-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:10:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>29/12/26 — Veille Économie</title>
       <description>Veille Économie du 29/12/2026.</description>
