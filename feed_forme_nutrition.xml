@@ -8,11 +8,20 @@
     <atom:link href="https://octbej-spec.github.io/veilles-audio/feed_forme_nutrition.xml" rel="self" type="application/rss+xml" />
     <language>fr-ca</language>
     <description>Émission hebdomadaire Forme et Nutrition personnalisée pour Yasmina.</description>
-    <lastBuildDate>Sat, 02 Jan 2027 09:00:07 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:08:00 -0500</lastBuildDate>
     <itunes:author>Veille Quotidienne</itunes:author>
     <itunes:summary>Émission hebdomadaire Forme et Nutrition personnalisée pour Yasmina.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News" />
+    <item>
+      <title>02/01/27 — Veille Forme et Nutrition</title>
+      <description>Veille Forme et Nutrition du 02/01/2027.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/Podcast_Veille_Forme_Nutrition_2027-01-02.mp3" length="15841920" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-forme_nutrition-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 -0500</pubDate>
+      <itunes:duration>00:11:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>26/12/26 — Veille Forme et Nutrition</title>
       <description>Veille Forme et Nutrition du 26/12/2026.</description>
