@@ -8,11 +8,20 @@
     <atom:link href="https://octbej-spec.github.io/veilles-audio/feed_economie.xml" rel="self" type="application/rss+xml" />
     <language>fr-ca</language>
     <description>Émission quotidienne d'analyse économique, marchés financiers et impacts concrets au Canada.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 10:00:11 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:40:02 -0500</lastBuildDate>
     <itunes:author>Veille Quotidienne</itunes:author>
     <itunes:summary>Émission quotidienne d'analyse économique, marchés financiers et impacts concrets au Canada.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News" />
+    <item>
+      <title>02/01/27 — Veille Économie</title>
+      <description>Veille Économie du 02/01/2027.</description>
+      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/02-01-27_Economie.mp3" length="16441440" type="audio/mpeg" />
+      <guid isPermaLink="false">veille-economie-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 05:30:00 -0500</pubDate>
+      <itunes:duration>00:11:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>31/12/26 — Veille Économie</title>
       <description>Veille Économie du 31/12/2026.</description>
@@ -65,15 +74,6 @@
       <guid isPermaLink="false">veille-economie-2026-12-26</guid>
       <pubDate>Sat, 26 Dec 2026 05:30:00 -0500</pubDate>
       <itunes:duration>00:11:49</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>25/12/26 — Veille Économie</title>
-      <description>Veille Économie du 25/12/2026.</description>
-      <enclosure url="https://octbej-spec.github.io/veilles-audio/audio/25-12-26_Economie.mp3" length="15587520" type="audio/mpeg" />
-      <guid isPermaLink="false">veille-economie-2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:10:49</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
